@@ -1,9 +1,27 @@
-<blockquote><i><b> "There is always space for improvement, no matter how long you've been in the business."</b> - Oscar De La Hoya </i></blockquote>
+# Hi, I'm Damiano Alves
 
-<p align="center">
-  <img src ="https://github-readme-stats.vercel.app/api?username=DamianoAlves&show_icons=true&count_private=true&theme=dark&hide_border=true&hide=issues&include_all_commits=true&bg_color=00000000">
-  <img src ="https://github-readme-stats.vercel.app/api/top-langs/?username=DamianoAlves&layout=compact&hide_border=true&theme=dark&bg_color=00000000&langs_count=10&hide=ruby,tex,css,php">
-</p>
+**Senior Software Engineer · Backend Engineering · API Design · DevOps**
 
-[![Linkedin Badge](https://img.shields.io/badge/-damianoalves-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/damianoalves/)](https://www.linkedin.com/in/damianoalves/)
-[![Gmail Badge](https://img.shields.io/badge/-damiano.alves@gmail.com-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:damiano.alves@gmail.com)](mailto:damiano.alves@gmail.com)
+I build maintainable, reliable backend software with a focus on clear interfaces and practical solutions. My public repositories reflect my interest in backend architecture and the different ecosystems used to build web services.
+
+## Technical interests
+
+- Backend development and REST API design
+- Software architecture, testing, and maintainability
+- Authentication, data modeling, and relational databases
+- Python, JavaScript, and Java
+
+## Selected projects
+
+| Project | Description | Stack |
+| --- | --- | --- |
+| [Flask Service](https://github.com/damianoalves/flask-service) | Modular backend service example with database migrations | Python · Flask · SQLAlchemy |
+| [Django API](https://github.com/damianoalves/Django-API) | REST API example with authentication and an OpenAPI specification | Python · Django REST Framework · PostgreSQL |
+| [Express API](https://github.com/damianoalves/Express-API) | Node.js API scaffold exploring middleware and application structure | JavaScript · Node.js · Express |
+| [Spring API](https://github.com/damianoalves/Spring-API) | REST API for wind-energy systems | Java · Spring Boot · PostgreSQL |
+
+These repositories are personal examples and experiments, not descriptions of my professional or proprietary work. Some use historical dependencies and are intended as references rather than production-ready templates.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/damianoalves/) · [Email](mailto:damiano.alves@gmail.com)
