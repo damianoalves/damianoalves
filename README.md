@@ -1,11 +1,8 @@
-# Damiano Alves
+![Damiano Alves — Senior Software Engineer specializing in backend engineering, API design and DevOps](profile-cover.svg)
 
-Senior Software Engineer working on backend services, API design, and DevOps.
+### Selected work
 
-### Selected projects
+**[Flask Service](https://github.com/damianoalves/flask-service)** · Modular Python service with SQLAlchemy and Alembic migrations.  
+**[Spring API](https://github.com/damianoalves/Spring-API)** · Java REST API for wind energy systems.
 
-- **[Flask Service](https://github.com/damianoalves/flask-service)** · A modular Python service with SQLAlchemy models and Alembic migrations.
-- **[Spring API](https://github.com/damianoalves/Spring-API)** · A Java REST API for wind energy systems.
-- **[Django API](https://github.com/damianoalves/Django-API)** · User authentication and address management with Django REST Framework.
-
-[LinkedIn](https://www.linkedin.com/in/damianoalves/) · [Email](mailto:damiano.alves@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/damianoalves/) &nbsp;·&nbsp; [Email](mailto:damiano.alves@gmail.com)
